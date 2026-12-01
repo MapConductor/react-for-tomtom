@@ -66,7 +66,9 @@ export class TomTomRasterLayerOverlayRenderer
     const handles = data.map((params) => {
       const { prev } = params;
       const next = params.current.state;
-      if (prev.state.source !== next.source) {
+      // `prev.state` is the same object as `next` once it has been changed in
+      // place, so compare the fingerprint taken when the layer was last drawn.
+      if (prev.fingerPrint.source !== params.current.fingerPrint.source) {
         // Replaced, not removed: the new layer keeps the old one's place among equal zIndexes.
         this.removeLayer(prev.layer, { keepStackPlace: true });
         return this.addLayer(next);
