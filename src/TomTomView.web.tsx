@@ -28,9 +28,12 @@ import {
   mapViewStateInternal,
   markerIconExtentPx,
 } from '@mapconductor/js-sdk-core';
-import { TomTomProvider, TomTomConfig } from './TomTomProvider';
-import type { TomTomViewStateInterface } from './TomTomViewState';
-import type { TomTomViewController } from './TomTomViewController';
+import {
+  TomTomProvider,
+  type TomTomConfig,
+  type TomTomViewController,
+  type TomTomViewStateInterface,
+} from '@mapconductor/js-for-tomtom';
 
 export interface TomTomMapViewProps extends MapViewBaseProps<TomTomViewStateInterface> {
   // Web-specific
