@@ -8,7 +8,9 @@
 //
 // ここから出す 2 つは web SDK を**型としてしか**参照しないので、実行時には何も
 // 引き込まない（`TomTomDesign` の `StyleInput` は `import type`）。
-export { TomTomDesign, type TomTomMapDesignType } from './TomTomDesign';
+// The design and the state come from `@mapconductor/js-for-tomtom/state`, which is native-safe
+// for the same reason.
+export { TomTomDesign, type TomTomMapDesignType } from '@mapconductor/js-for-tomtom/state';
 export {
   TomTomViewState,
   useTomTomViewState,
