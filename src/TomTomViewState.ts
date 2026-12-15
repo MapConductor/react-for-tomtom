@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useObservedMapViewState } from '@mapconductor/js-sdk-react/internal';
 import {
   TomTomViewState,
   type TomTomViewStateInterface,
@@ -12,5 +13,6 @@ export type { TomTomViewStateInterface, TomTomViewStateParams };
 
 export function useTomTomViewState(params: TomTomViewStateParams = {}): TomTomViewStateInterface {
   const [state] = useState(() => new TomTomViewState(params));
+  useObservedMapViewState(state);
   return state;
 }
