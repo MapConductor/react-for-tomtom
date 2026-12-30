@@ -45,10 +45,10 @@
     "@mapconductor/js-for-tomtom": "^0.6.0",
     "@mapconductor/js-sdk-core": "^0.5.0",
     "@mapconductor/js-sdk-react": "^0.6.0",
-    "@tomtom-org/maps-sdk": "^1.0.0",
-    "@turf/turf": "^7.4.0",
+    "@tomtom-org/maps-sdk": "^1.1.1",
+    "@turf/turf": "^7.5.1",
     "lodash-es": "^4.18.1",
-    "maplibre-gl": "^6.16.0"
+    "maplibre-gl": "^6.23.1"
   },
   "devDependencies": {
     "react": "^19.3.1",
