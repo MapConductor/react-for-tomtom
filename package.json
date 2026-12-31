@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/react-for-tomtom",
-  "version": "0.4.1",
+  "version": "0.6.1",
   "description": "TomTom Orbis provider for MapConductor React SDK",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -25,8 +25,7 @@
   "scripts": {
     "build": "tsup src/index.ts src/state.ts --format cjs,esm --dts",
     "dev": "tsup src/index.ts src/state.ts --format cjs,esm --watch",
-    "clean": "rm -rf dist",
-    "test": "node --test \"test/**/*.test.mjs\""
+    "clean": "rm -rf dist"
   },
   "keywords": [
     "maps",
@@ -39,16 +38,17 @@
   "author": "MapConductor",
   "license": "Apache-2.0",
   "peerDependencies": {
-    "@mapconductor/js-sdk-core": "^0.4.1",
+    "@mapconductor/js-sdk-core": "^0.5.0",
     "react": "^18.0.0 || ^19.0.0"
   },
   "dependencies": {
-    "@mapconductor/js-sdk-core": "^0.4.1",
-    "@mapconductor/js-sdk-react": "^0.4.1",
-    "@tomtom-org/maps-sdk": "^1.0.0",
-    "@turf/turf": "^7.4.0",
+    "@mapconductor/js-for-tomtom": "^0.6.0",
+    "@mapconductor/js-sdk-core": "^0.5.0",
+    "@mapconductor/js-sdk-react": "^0.6.1",
+    "@tomtom-org/maps-sdk": "^1.1.1",
+    "@turf/turf": "^7.5.1",
     "lodash-es": "^4.18.1",
-    "maplibre-gl": "^6.16.0"
+    "maplibre-gl": "^6.23.1"
   },
   "devDependencies": {
     "react": "^19.3.1",
